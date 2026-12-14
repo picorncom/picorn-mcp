@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cueqzapper/picorn",
+  "title": "Picorn",
+  "description": "Design editable social posts, flyers and slideshows: layers, templates, photo library, renders.",
+  "version": "2.7.0",
+  "websiteUrl": "https://picorn.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://picorn.com/mcp"
+    }
+  ]
+}

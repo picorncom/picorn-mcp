@@ -79,6 +79,12 @@ The MCP server does not generate or render videos; it publishes videos you alrea
 
 See [`examples/prompts.md`](examples/prompts.md) for prompts to try.
 
+## Try it on Glama
+
+[![Picorn MCP connector](https://glama.ai/mcp/connectors/io.github.cueqzapper/picorn/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.cueqzapper/picorn)
+
+On the [Glama listing](https://glama.ai/mcp/connectors/io.github.cueqzapper/picorn) you can browse the server's tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting a client.
+
 ## Support
 
 - Website: https://picorn.com
